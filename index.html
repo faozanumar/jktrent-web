@@ -47,6 +47,7 @@ section{padding:84px 0}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--pink);margin-bottom:10px}
 .lead{color:var(--soft);max-width:620px;margin:0 0 32px;font-size:17px}
 .head-row{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+@media(max-width:700px){section,#kontak{padding:60px 0}h2{font-size:27px}.lead{font-size:16px;margin-bottom:24px}.wrap{padding:0 16px}}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
@@ -59,7 +60,8 @@ section{padding:84px 0}
 nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:14px;height:68px}
 .logo{font:700 17px var(--hd);text-decoration:none;display:flex;gap:10px;align-items:center;white-space:nowrap}
-.logo i{width:32px;height:32px;border-radius:10px;background:var(--blue);display:grid;place-items:center;color:var(--sun);font-style:normal;font-size:15px;box-shadow:0 6px 16px -6px var(--blue)}
+.logo span{overflow:hidden;text-overflow:ellipsis}
+.logo i{flex:none;width:32px;height:32px;border-radius:10px;background:var(--blue);display:grid;place-items:center;color:var(--sun);font-style:normal;font-size:15px;box-shadow:0 6px 16px -6px var(--blue)}
 nav ul{display:flex;gap:22px;list-style:none;margin:0 auto;padding:0}
 nav ul a{text-decoration:none;font-weight:600;font-size:15px;color:var(--soft)}
 nav ul a:hover{color:var(--ink)}
@@ -74,10 +76,11 @@ nav .cta{min-height:40px;padding:0 16px;font-size:14px}
 .mnav a{padding:12px 0;font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
 .mnav.on{display:flex}
 @media(max-width:900px){nav ul{display:none}#menuBtn{display:inline-flex}nav .cta{display:none}}
+@media(max-width:480px){nav .wrap{gap:8px;height:60px}.logo{font-size:14px;gap:8px}.logo i{width:28px;height:28px;font-size:13px}.tools{gap:6px}.tg{height:38px;min-width:38px;padding:0 10px}#langBtn svg{display:none}}
 </style>
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top"><i>★</i>jktrent.s24ultra</a>
+    <a class="logo" href="#top"><i>★</i><span>jktrent.s24ultra</span></a>
     <ul>
       <li><a href="#cek" data-i="nav.cek">Cek unit</a></li>
       <li><a href="#hp" data-i="nav.hp">Pilihan HP</a></li>
@@ -128,7 +131,26 @@ nav .cta{min-height:40px;padding:0 16px;font-size:14px}
 .art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
 .float{animation:fl 5s ease-in-out infinite}
 @keyframes fl{50%{transform:translateY(-10px)}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.art svg{max-width:360px;margin:auto}}
+.stats div{min-width:0}
+@media(max-width:1020px) and (min-width:701px){
+  .hero{padding-top:52px}
+  .hero .wrap{grid-template-columns:minmax(0,1.45fr) minmax(0,.55fr);gap:20px}
+  .hero h1{font-size:clamp(34px,5.2vw,46px)}
+  .feat{grid-template-columns:1fr;gap:8px}
+  .art svg{max-width:280px;margin-left:auto}}
+@media(max-width:700px){
+  .hero{padding-top:36px}
+  .hero .wrap{grid-template-columns:1fr;gap:0}
+  .badge{margin-bottom:16px}
+  .hero p.sub{font-size:16px}
+  .hero .ctas{margin:22px 0}
+  .hero .ctas .btn{flex:1 1 0;padding:0 14px}
+  .feat{margin-bottom:22px}
+  .stats{max-width:none;margin-bottom:8px}
+  .stats div{padding:12px}
+  .stats b{font-size:21px}
+  .stats small{font-size:12px;line-height:1.3;display:block}
+  .art svg{max-width:220px;margin:0 auto}}
 @media(max-width:420px){.feat{grid-template-columns:1fr}}
 </style>
 <header class="hero" id="top">
@@ -199,7 +221,8 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
 .unit.off{opacity:.65}.unit.off .btn{background:var(--line);color:var(--soft);cursor:not-allowed;box-shadow:none;transform:none}
 .empty{border:2px dashed var(--line);border-radius:20px;padding:36px 24px;color:var(--soft);text-align:center;display:grid;place-items:center;gap:10px;min-height:220px}
 .empty svg{width:44px;height:44px;color:var(--blue-ink);opacity:.7}
-@media(max-width:780px){.panel{grid-template-columns:1fr;padding:20px}}
+@media(max-width:780px){.panel{grid-template-columns:1fr;padding:20px;border-radius:22px}.steps3{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.steps3 li{flex-direction:column;text-align:center;gap:6px;font-size:13px;line-height:1.3}}
+@media(max-width:420px){.units{grid-template-columns:1fr}}
 </style>
 <section id="cek"><div class="wrap">
   <div class="reveal">
@@ -224,7 +247,8 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
 
 <!-- ===================== PILIHAN HP ===================== -->
 <style>
-.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+@media(max-width:540px){.ph .pic{height:120px}}
 .ph{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s}
 .ph:hover{transform:translateY(-4px)}
 .ph .pic{height:150px;border-radius:16px;background:var(--bg2);display:grid;place-items:center;margin-bottom:18px;position:relative;overflow:hidden}
@@ -285,7 +309,8 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
 .ben b{display:inline-block;font-size:12px;background:var(--sun);color:#14122b;border-radius:999px;padding:3px 10px;margin-bottom:10px;font-weight:800}
 .ben h3{font-size:18px}.ben p{margin:0;color:var(--soft);font-size:15px}
 .fine{font-size:13px;color:var(--soft);margin-top:16px}
-@media(max-width:860px){.ben{grid-template-columns:1fr}}
+@media(max-width:1020px) and (min-width:641px){.ben div{padding:20px}}
+@media(max-width:640px){.ben{grid-template-columns:1fr}}
 </style>
 <section id="benefit"><div class="wrap">
   <div class="reveal">
@@ -338,7 +363,8 @@ details p{margin:0 0 18px;color:var(--soft)}
 .soc a span{font-weight:500;font-size:13px;opacity:.85;display:block}
 .cta-band .btn{background:#fff;color:#14122b;min-height:56px;font-size:17px;padding:0 28px}
 .cta-band .btn svg.i{color:#1faa53}
-@media(max-width:760px){.cta-band{grid-template-columns:1fr;padding:32px 24px}}
+@media(max-width:860px){.cta-band{grid-template-columns:1fr;padding:32px 24px}.cta-band .btn{justify-self:start}}
+@media(max-width:480px){.cta-band{border-radius:24px;padding:28px 20px}.cta-band .btn{justify-self:stretch}.soc a{flex:1 1 140px}}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--soft);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{text-decoration:none}

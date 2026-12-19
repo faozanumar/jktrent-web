@@ -230,6 +230,7 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
 .ph .pic{height:150px;border-radius:16px;background:var(--bg2);display:grid;place-items:center;margin-bottom:18px;position:relative;overflow:hidden}
 .ph .pic::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:var(--blue);opacity:.12;right:-30px;bottom:-40px}
 .ph .pic svg{width:64px;height:auto;position:relative;z-index:1}
+:root[data-theme=dark] .ph .pic{background:#22266a}:root[data-theme=dark] .ph .pic::after{opacity:.35}
 .ph .tag{font-size:12px;font-weight:800;color:var(--blue-ink)}
 .ph h3{font-size:19px;margin:4px 0 12px}
 .ph ul{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
@@ -569,8 +570,8 @@ $('phoneCount').textContent = CONFIG.phones.length;
 
 /* ---------------- ikon HP ---------------- */
 const art = b => b === 'iPhone'
-  ? '<svg viewBox="0 0 60 100" aria-hidden="true"><rect width="60" height="100" rx="12" fill="#14122b"/><rect x="6" y="6" width="28" height="28" rx="8" fill="#3340ff"/><circle cx="14" cy="14" r="5" fill="#fff"/><circle cx="26" cy="14" r="5" fill="#fff"/><circle cx="14" cy="26" r="5" fill="#fff"/><circle cx="27" cy="27" r="2" fill="#ffc93c"/></svg>'
-  : '<svg viewBox="0 0 60 100" aria-hidden="true"><rect width="60" height="100" rx="8" fill="#14122b"/><circle cx="14" cy="14" r="6" fill="#ff2e63"/><circle cx="14" cy="30" r="6" fill="#ff2e63"/><circle cx="14" cy="46" r="6" fill="#ff2e63"/><circle cx="28" cy="20" r="3" fill="#ffc93c"/></svg>';
+  ? '<svg viewBox="0 0 60 100" aria-hidden="true"><rect x="1" y="1" width="58" height="98" rx="12" fill="#14122b" stroke="#6d74c9" stroke-width="2"/><rect x="6" y="6" width="28" height="28" rx="8" fill="#3340ff"/><circle cx="14" cy="14" r="5" fill="#fff"/><circle cx="26" cy="14" r="5" fill="#fff"/><circle cx="14" cy="26" r="5" fill="#fff"/><circle cx="27" cy="27" r="2" fill="#ffc93c"/></svg>'
+  : '<svg viewBox="0 0 60 100" aria-hidden="true"><rect x="1" y="1" width="58" height="98" rx="8" fill="#14122b" stroke="#6d74c9" stroke-width="2"/><circle cx="14" cy="14" r="6" fill="#ff2e63"/><circle cx="14" cy="30" r="6" fill="#ff2e63"/><circle cx="14" cy="46" r="6" fill="#ff2e63"/><circle cx="28" cy="20" r="3" fill="#ffc93c"/></svg>';
 const brandOf = m => /iphone/i.test(m) ? 'iPhone' : 'Samsung';
 const check = '<svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>';
 

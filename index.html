@@ -40,7 +40,10 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:14px;border:0;font:700 16px/1 "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;background:var(--pink);color:#fff;transition:transform .15s,box-shadow .15s,background .15s}
 .btn:hover{transform:translateY(-1px);background:#E25A3F}
 .btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
-.btn.alt:hover{background:var(--ink);color:var(--bg);box-shadow:none}
+.btn.alt:hover,.hero .btn.alt:hover{background:var(--ink);color:var(--bg);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--line);color:var(--ink)}
+.cta-band .btn:hover{background:#E25A3F;color:#fff}
+.unit.off .btn:hover{background:var(--line);color:var(--soft)}
 .btn.ghost{background:var(--bg2);color:var(--ink)}
 .logo i,.tg{color:inherit}
 :focus-visible{outline:3px solid #F16B50;outline-offset:2px}

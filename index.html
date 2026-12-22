@@ -6,9 +6,9 @@
 <title>sewahpdong — Sewa HP konser</title>
 <meta name="claude:search" content="Situs satu halaman untuk usaha sewa HP flagship khusus konser, dengan mode gelap dan terang serta pilihan bahasa Indonesia dan Inggris. Pengunjung memilih event, melihat unit HP yang tersedia, lalu mengisi formulir sewa yang disimpan ke Google Sheet dan dikirim ke WhatsApp admin. Tampilan biru kobalt dan merah muda dengan ilustrasi HP dan lightstick, mirip landing page rental gadget.">
 <meta name="description" content="Sewa HP flagship (Samsung Ultra & iPhone Pro) untuk konser. Rekam fancam terbaik dengan harga bersahabat.">
-<meta name="theme-color" content="#3340ff">
+<meta name="theme-color" content="#F6F3EC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>
 /* tema & bahasa dipasang sebelum halaman tampil, supaya tidak berkedip */
 try{
@@ -19,30 +19,31 @@ try{
 </script>
 <style>
 :root{
-  --bg:#f6f6fb;--bg2:#eeeffd;--card:#ffffff;--ink:#14122b;--soft:#5d5a78;--line:#e6e4f1;
-  --blue:#3340ff;--blue-ink:#3340ff;--pink:#ff2e63;--sun:#ffc93c;
-  --hero:#3340ff;--hero2:#2730d9;--ok-bg:#dcf7e6;--ok:#0b6b33;--no-bg:#ffe1e8;--no:#a3123b;
-  --shadow:0 1px 2px rgba(20,18,43,.04),0 12px 32px -12px rgba(20,18,43,.14);
-  --hd:"Unbounded",ui-rounded,system-ui,sans-serif;--r:22px;color-scheme:light}
+  --bg:#F6F3EC;--bg2:#EFE9DD;--card:#FFFFFF;--ink:#17243A;--soft:#55627A;--line:#E4DDCF;
+  --blue:#17243A;--blue-ink:#17243A;--pink:#F16B50;--sun:#F16B50;--peach:#FBDCCF;--navy:#17243A;
+  --hero:#F6F3EC;--hero2:#EFE9DD;--ok-bg:#E1F2E6;--ok:#1E6B3D;--no-bg:#FBE3DD;--no:#A8381F;
+  --shadow:0 1px 2px rgba(23,36,58,.04),0 10px 28px -14px rgba(23,36,58,.18);
+  --hd:"Plus Jakarta Sans",system-ui,sans-serif;--r:20px;color-scheme:light}
 :root[data-theme=dark]{
-  --bg:#0b0c1c;--bg2:#111331;--card:#16183a;--ink:#f1f0ff;--soft:#aeacc9;--line:#272b55;
-  --blue:#5b66ff;--blue-ink:#9aa2ff;--pink:#ff4d7a;--sun:#ffd25a;
-  --hero:#151a5c;--hero2:#0f1346;--ok-bg:#103a25;--ok:#7ee2a6;--no-bg:#43142a;--no:#ff9db6;
+  --bg:#101A2B;--bg2:#15213A;--card:#1A2840;--ink:#F6F3EC;--soft:#B3BAC8;--line:#2A3852;
+  --blue:#F16B50;--blue-ink:#F79A84;--pink:#F16B50;--sun:#F79A84;--peach:#3A2C33;--navy:#0B1322;
+  --hero:#101A2B;--hero2:#15213A;--ok-bg:#16382A;--ok:#86D9A5;--no-bg:#43221C;--no:#F7A792;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 16px 40px -16px rgba(0,0,0,.6);color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;transition:background .25s,color .25s}
-h1,h2,h3{font-family:var(--hd);line-height:1.1;margin:0 0 .45em;letter-spacing:-.01em}
+h1,h2,h3{font-family:var(--hd);font-weight:800;line-height:1.08;margin:0 0 .45em;letter-spacing:-.03em}
 h2{font-size:clamp(26px,4vw,40px)}
 a{color:inherit}
 svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .wrap{max-width:1180px;margin:auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:700 16px/1 "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;background:var(--pink);color:#fff;transition:transform .15s,box-shadow .15s,background .15s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px -10px var(--pink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:14px;border:0;font:700 16px/1 "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;background:var(--pink);color:#fff;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-1px);background:#E25A3F}
 .btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
-.btn.alt:hover{box-shadow:inset 0 0 0 2px currentColor,0 10px 24px -14px currentColor}
+.btn.alt:hover{background:var(--ink);color:var(--bg);box-shadow:none}
 .btn.ghost{background:var(--bg2);color:var(--ink)}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.logo i,.tg{color:inherit}
+:focus-visible{outline:3px solid #F16B50;outline-offset:2px}
 section{padding:84px 0}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--pink);margin-bottom:10px}
 .lead{color:var(--soft);max-width:620px;margin:0 0 32px;font-size:17px}
@@ -61,7 +62,7 @@ nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 82%,
 nav .wrap{display:flex;align-items:center;gap:14px;height:68px}
 .logo{font:700 17px var(--hd);text-decoration:none;display:flex;gap:10px;align-items:center;white-space:nowrap}
 .logo span{overflow:hidden;text-overflow:ellipsis}
-.logo i{flex:none;width:32px;height:32px;border-radius:10px;background:var(--blue);display:grid;place-items:center;color:var(--sun);font-style:normal;font-size:15px;box-shadow:0 6px 16px -6px var(--blue)}
+.logo i{flex:none;width:32px;height:32px;border-radius:10px;background:var(--navy);display:grid;place-items:center;color:#F16B50;font-style:normal;font-size:15px}
 nav ul{display:flex;gap:22px;list-style:none;margin:0 auto;padding:0}
 nav ul a{text-decoration:none;font-weight:600;font-size:15px;color:var(--soft)}
 nav ul a:hover{color:var(--ink)}
@@ -107,28 +108,26 @@ nav .cta{min-height:40px;padding:0 16px;font-size:14px}
 
 <!-- ===================== HERO ===================== -->
 <style>
-.hero{position:relative;background:var(--hero);color:#fff;padding:64px 0 0;overflow:hidden;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:auto -10% -40% auto;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,46,99,.45),transparent 62%);z-index:-1}
-.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(to bottom,#000,transparent 85%);z-index:-1}
+.hero{position:relative;background:var(--hero);color:var(--ink);padding:64px 0 0;overflow:hidden;isolation:isolate}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:end}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);padding:6px 14px 6px 8px;border-radius:999px;font-weight:600;font-size:14px;margin-bottom:20px}
-.badge b{background:var(--sun);color:#14122b;border-radius:999px;padding:2px 8px;font-size:12px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--peach);border:0;padding:6px 14px 6px 8px;border-radius:999px;font-weight:600;font-size:14px;margin-bottom:20px}
+.badge b{background:transparent;color:#F16B50;border-radius:999px;padding:2px 8px;font-size:12px}
 .hero h1{font-size:clamp(36px,5.6vw,62px)}
-.hero h1 em{font-style:normal;color:var(--sun)}
-.hero p.sub{font-size:18px;opacity:.9;max-width:520px;margin:0}
+.hero h1 em{font-style:normal;color:#F16B50}
+.hero p.sub{font-size:18px;color:var(--soft);max-width:520px;margin:0}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
-.hero .btn.alt{color:#fff}
+.hero .btn.alt{color:var(--ink)}
 .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 28px;padding:0;list-style:none;max-width:520px}
 .feat li{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
-.feat li span{width:32px;height:32px;border-radius:10px;background:rgba(255,255,255,.14);display:grid;place-items:center;flex:none}
-.feat svg.i{width:17px;height:17px;color:var(--sun)}
-.stats{display:flex;flex-wrap:wrap;gap:0;margin:0 0 48px;background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.14);border-radius:18px;max-width:520px}
-.stats div{flex:1 1 0;padding:14px 18px;border-left:1px solid rgba(255,255,255,.14)}
+.feat li span{width:34px;height:34px;border-radius:10px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;flex:none}
+.feat svg.i{width:17px;height:17px;color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;gap:0;margin:0 0 48px;background:var(--card);border:1px solid var(--line);border-radius:18px;max-width:520px;box-shadow:var(--shadow)}
+.stats div{flex:1 1 0;padding:14px 18px;border-left:1px solid var(--line)}
 .stats div:first-child{border-left:0}
-.stats b{display:block;font:700 24px var(--hd);color:var(--sun)}
-.stats small{font-size:13px;opacity:.85}
+.stats b{display:block;font:800 26px var(--hd);letter-spacing:-.03em;color:var(--ink)}
+.stats small{font-size:13px;color:var(--soft)}
 .art{position:relative}
-.art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.art svg{width:100%;height:auto;display:block}
 .float{animation:fl 5s ease-in-out infinite}
 @keyframes fl{50%{transform:translateY(-10px)}}
 .stats div{min-width:0}
@@ -173,22 +172,35 @@ nav .cta{min-height:40px;padding:0 16px;font-size:14px}
       </div>
     </div>
     <div class="art">
-      <svg viewBox="0 0 400 430" aria-hidden="true">
-        <defs><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc93c" stop-opacity=".6"/><stop offset="1" stop-color="#ffc93c" stop-opacity="0"/></linearGradient></defs>
-        <polygon points="70,0 110,0 200,300 150,300" fill="url(#beam)"/><polygon points="290,0 330,0 260,300 210,300" fill="url(#beam)"/>
-        <g class="float"><g transform="rotate(-8 200 260)">
-          <rect x="120" y="90" width="170" height="330" rx="30" fill="#14122b"/>
-          <rect x="130" y="100" width="150" height="310" rx="22" fill="#ff2e63"/>
-          <rect x="140" y="150" width="130" height="90" rx="10" fill="#14122b"/>
-          <circle cx="170" cy="215" r="10" fill="#ffc93c"/><circle cx="205" cy="200" r="13" fill="#fff"/><circle cx="240" cy="215" r="10" fill="#ffc93c"/>
-          <rect x="152" y="225" width="106" height="8" rx="4" fill="#3340ff"/>
-          <circle cx="205" cy="290" r="24" fill="#fff"/><circle cx="205" cy="290" r="15" fill="#ff2e63"/>
-          <rect x="150" y="330" width="110" height="10" rx="5" fill="rgba(255,255,255,.35)"/><rect x="150" y="330" width="62" height="10" rx="5" fill="#fff"/>
-          <text x="152" y="135" fill="#fff" font-family="Plus Jakarta Sans" font-weight="800" font-size="13">● REC 4K</text>
-          <text x="238" y="135" fill="#fff" font-family="Plus Jakarta Sans" font-weight="800" font-size="13">10×</text>
-        </g></g>
-        <g transform="rotate(18 330 300)"><rect x="322" y="250" width="16" height="170" rx="8" fill="#fff"/><circle cx="330" cy="236" r="34" fill="#ffc93c"/><circle cx="330" cy="236" r="22" fill="#fff" opacity=".7"/></g>
-        <g fill="#ffc93c"><path d="M50 150l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="M360 110l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path d="M80 300l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>
+      <svg viewBox="0 0 420 440" aria-hidden="true">
+        <circle cx="230" cy="215" r="185" style="fill:var(--peach)"/>
+        <g style="fill:var(--ink)" opacity=".14">
+          <path d="M0 440V360c20-8 30-40 42-38s6 30 18 34 16-50 30-48 4 40 18 42 20-36 34-30-2 34 14 38 22-44 36-40 0 40 16 42 18-30 32-26-4 32 12 36 24-40 38-36 2 38 16 40 20-28 34-24-2 30 14 32 22-38 36-34 6 36 20 38 18-26 30-22V440z"/>
+          <path d="M70 330l-8-60 10-2 8 56zM180 318l2-66 10 1-2 64zM300 322l14-58 10 3-14 56zM378 330l-6-52 10-1 6 50z"/>
+        </g>
+        <g class="float">
+          <g transform="rotate(-9 170 240)">
+            <rect x="80" y="70" width="170" height="340" rx="34" fill="#D9D6CF"/>
+            <rect x="86" y="76" width="158" height="328" rx="29" fill="#C9C5BC"/>
+            <rect x="100" y="92" width="96" height="102" rx="26" fill="#BDB8AE"/>
+            <circle cx="128" cy="120" r="19" fill="#17243A"/><circle cx="128" cy="120" r="9" fill="#2E405F"/>
+            <circle cx="170" cy="142" r="19" fill="#17243A"/><circle cx="170" cy="142" r="9" fill="#2E405F"/>
+            <circle cx="128" cy="166" r="19" fill="#17243A"/><circle cx="128" cy="166" r="9" fill="#2E405F"/>
+            <circle cx="172" cy="112" r="6" fill="#F6F3EC"/>
+            <path d="M165 255c-6 0-11 6-11 13 0 9 8 19 12 19 2 0 4-2 7-2s4 2 7 2c4 0 12-10 12-19 0-7-5-13-11-13-3 0-5 2-8 2s-5-2-8-2z" fill="#B3AEA4"/>
+          </g>
+          <g transform="rotate(7 300 230)">
+            <rect x="215" y="40" width="175" height="360" rx="16" fill="#2B3550"/>
+            <rect x="221" y="46" width="163" height="348" rx="12" fill="#3A4566"/>
+            <g fill="#17243A" stroke="#55607E" stroke-width="3">
+              <circle cx="252" cy="92" r="20"/><circle cx="252" cy="142" r="20"/><circle cx="252" cy="192" r="20"/>
+              <circle cx="292" cy="104" r="11"/><circle cx="292" cy="168" r="11"/>
+            </g>
+            <g fill="#41537A"><circle cx="252" cy="92" r="8"/><circle cx="252" cy="142" r="8"/><circle cx="252" cy="192" r="8"/></g>
+            <circle cx="292" cy="136" r="5" fill="#F6F3EC" opacity=".8"/>
+          </g>
+        </g>
+        <g stroke="#F16B50" stroke-width="7" stroke-linecap="round"><path d="M372 52l14-24"/><path d="M384 72l24-12"/><path d="M386 94h22"/></g>
       </svg>
     </div>
   </div>
@@ -201,7 +213,7 @@ nav .cta{min-height:40px;padding:0 16px;font-size:14px}
 .steps3{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
 .steps3 li{display:flex;gap:12px;align-items:center;font-weight:600;font-size:15px;color:var(--soft)}
 .steps3 li b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--bg2);color:var(--blue-ink);font-size:13px;flex:none}
-.steps3 li.on{color:var(--ink)}.steps3 li.on b{background:var(--blue);color:#fff}
+.steps3 li.on{color:var(--ink)}.steps3 li.on b{background:#F16B50;color:#fff}
 label.f{display:block;font-weight:700;margin-bottom:6px;font-size:15px}
 select,input[type=text],input[type=tel],textarea{width:100%;min-height:50px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:16px "Plus Jakarta Sans",sans-serif;transition:border-color .15s}
 select:hover,input:hover,textarea:hover{border-color:var(--blue)}
@@ -252,9 +264,9 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
 .ph{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s}
 .ph:hover{transform:translateY(-4px)}
 .ph .pic{height:150px;border-radius:16px;background:var(--bg2);display:grid;place-items:center;margin-bottom:18px;position:relative;overflow:hidden}
-.ph .pic::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:var(--blue);opacity:.12;right:-30px;bottom:-40px}
+.ph .pic::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:var(--peach);opacity:1;right:-30px;bottom:-40px}
 .ph .pic svg{width:64px;height:auto;position:relative;z-index:1}
-:root[data-theme=dark] .ph .pic{background:#22266a}:root[data-theme=dark] .ph .pic::after{opacity:.35}
+:root[data-theme=dark] .ph .pic{background:#15213A}
 .ph .tag{font-size:12px;font-weight:800;color:var(--blue-ink)}
 .ph h3{font-size:19px;margin:4px 0 12px}
 .ph ul{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
@@ -275,13 +287,13 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
 
 <!-- ===================== CARA SEWA ===================== -->
 <style>
-#cara{background:var(--pink);color:#fff;position:relative;overflow:hidden}
-:root[data-theme=dark] #cara{background:#3a0f2a}
-#cara .eyebrow{color:var(--sun)}
-#cara .lead{color:#fff;opacity:.9}
+#cara{background:#17243A;color:#F6F3EC;position:relative;overflow:hidden}
+:root[data-theme=dark] #cara{background:#0B1322}
+#cara .eyebrow{color:#F79A84}
+#cara .lead{color:#C9CFDA;opacity:1}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s;list-style:none;padding:0;margin:0}
-.steps li{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.2);border-radius:var(--r);padding:24px;position:relative}
-.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--sun);color:#14122b;font:700 18px var(--hd);margin-bottom:16px}
+.steps li{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:24px;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#F16B50;color:#fff;font:800 18px var(--hd);margin-bottom:16px}
 .steps h3{font-size:17px}.steps p{margin:0;opacity:.92;font-size:15px}
 @media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.steps{grid-template-columns:1fr}}
@@ -306,7 +318,7 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
 .ben div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--shadow)}
 .ben .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--bg2);color:var(--blue-ink);margin-bottom:16px}
 .ben .ic svg.i{width:26px;height:26px}
-.ben b{display:inline-block;font-size:12px;background:var(--sun);color:#14122b;border-radius:999px;padding:3px 10px;margin-bottom:10px;font-weight:800}
+.ben b{display:inline-block;font-size:12px;background:var(--peach);color:#C24A31;border-radius:999px;padding:3px 10px;margin-bottom:10px;font-weight:800}
 .ben h3{font-size:18px}.ben p{margin:0;color:var(--soft);font-size:15px}
 .fine{font-size:13px;color:var(--soft);margin-top:16px}
 @media(max-width:1020px) and (min-width:641px){.ben div{padding:20px}}
@@ -355,14 +367,13 @@ details p{margin:0 0 18px;color:var(--soft)}
 <!-- ===================== KONTAK + FOOTER ===================== -->
 <style>
 #kontak{padding:84px 0}
-.cta-band{background:var(--hero);color:#fff;border-radius:32px;padding:48px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;position:relative;overflow:hidden;isolation:isolate}
-.cta-band::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,46,99,.5),transparent 65%);right:-120px;top:-160px;z-index:-1}
+.cta-band{background:#17243A;color:#F6F3EC;border-radius:32px;padding:48px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;position:relative;overflow:hidden;isolation:isolate}
 .cta-band h2{margin-bottom:.3em}.cta-band p{margin:0;opacity:.9;max-width:520px}
 .soc{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.soc a{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:8px 18px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);text-decoration:none;font-weight:700;font-size:15px}
+.soc a{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:8px 18px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);text-decoration:none;font-weight:700;font-size:15px}
 .soc a span{font-weight:500;font-size:13px;opacity:.85;display:block}
-.cta-band .btn{background:#fff;color:#14122b;min-height:56px;font-size:17px;padding:0 28px}
-.cta-band .btn svg.i{color:#1faa53}
+.cta-band .btn{background:#F16B50;color:#fff;min-height:56px;font-size:17px;padding:0 28px}
+.cta-band .btn svg.i{color:#fff}
 @media(max-width:860px){.cta-band{grid-template-columns:1fr;padding:32px 24px}.cta-band .btn{justify-self:start}}
 @media(max-width:480px){.cta-band{border-radius:24px;padding:28px 20px}.cta-band .btn{justify-self:stretch}.soc a{flex:1 1 140px}}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--soft);font-size:14px}
@@ -596,8 +607,8 @@ $('phoneCount').textContent = CONFIG.phones.length;
 
 /* ---------------- ikon HP ---------------- */
 const art = b => b === 'iPhone'
-  ? '<svg viewBox="0 0 60 100" aria-hidden="true"><rect x="1" y="1" width="58" height="98" rx="12" fill="#14122b" stroke="#6d74c9" stroke-width="2"/><rect x="6" y="6" width="28" height="28" rx="8" fill="#3340ff"/><circle cx="14" cy="14" r="5" fill="#fff"/><circle cx="26" cy="14" r="5" fill="#fff"/><circle cx="14" cy="26" r="5" fill="#fff"/><circle cx="27" cy="27" r="2" fill="#ffc93c"/></svg>'
-  : '<svg viewBox="0 0 60 100" aria-hidden="true"><rect x="1" y="1" width="58" height="98" rx="8" fill="#14122b" stroke="#6d74c9" stroke-width="2"/><circle cx="14" cy="14" r="6" fill="#ff2e63"/><circle cx="14" cy="30" r="6" fill="#ff2e63"/><circle cx="14" cy="46" r="6" fill="#ff2e63"/><circle cx="28" cy="20" r="3" fill="#ffc93c"/></svg>';
+  ? '<svg viewBox="0 0 60 100" aria-hidden="true"><rect x="1" y="1" width="58" height="98" rx="12" fill="#D2CEC5" stroke="#B7B2A8" stroke-width="2"/><rect x="6" y="6" width="28" height="28" rx="8" fill="#BDB8AE"/><circle cx="14" cy="14" r="5" fill="#17243A"/><circle cx="26" cy="20" r="5" fill="#17243A"/><circle cx="14" cy="26" r="5" fill="#17243A"/><circle cx="27" cy="10" r="2" fill="#F16B50"/></svg>'
+  : '<svg viewBox="0 0 60 100" aria-hidden="true"><rect x="1" y="1" width="58" height="98" rx="6" fill="#3A4566" stroke="#55607E" stroke-width="2"/><circle cx="14" cy="14" r="6" fill="#17243A"/><circle cx="14" cy="30" r="6" fill="#17243A"/><circle cx="14" cy="46" r="6" fill="#17243A"/><circle cx="28" cy="20" r="3" fill="#F16B50"/></svg>';
 const brandOf = m => /iphone/i.test(m) ? 'iPhone' : 'Samsung';
 const check = '<svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>';
 
